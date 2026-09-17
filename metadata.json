@@ -1,0 +1,6 @@
+{
+  "name": "Sales Coaching Intelligence",
+  "description": "AI-powered sales coaching intelligence platform featuring diarized call transcripts, interactive sentiment & engagement timeline graph, and coaching cards with wins and missed opportunities.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
